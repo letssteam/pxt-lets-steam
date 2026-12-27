@@ -160,3 +160,10 @@ The pxt-stm32 target depends on several other repos. The main ones are:
 - https://github.com/microsoft/pxt-commmon-packages, common APIs accross various MakeCode editors
 - https://github.com/lancaster-university/codal-core, CODAL core project
 - https://github.com/letssteam/codal-stm32, stm32 layer
+
+## License
+
+[GPL-3.0-or-later](LICENSE), with an [additional permission](LICENSE-EXCEPTION.md) to link with the
+software of STMicroelectronics under SLA0044 (Bluetooth and USB). The third-party material keeps its own licenses: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+The code published before this change was under the MIT license: its notice stays in [LICENSES/MIT.txt](LICENSES/MIT.txt).

@@ -24,7 +24,7 @@
     "url": "git+https://github.com/letsteam/pxt-lets-steam.git"
   },
   "author": "",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/letsteam/pxt-lets-steam#readme",
   "files": [
     "README.md",
